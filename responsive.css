@@ -1,0 +1,182 @@
+@media screen and (max-width: 1024px) {
+    header {
+        width: 100%;
+    }
+    header nav {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px 20px;
+    }
+    .liens {
+        gap: 30px;
+        margin-top: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .s1 {
+        padding: 1rem;
+    }
+    .s1-d1 {
+        flex-direction: column;
+        margin: 40px 20px;
+        text-align: center;
+    }
+    .s1-d1-1 {
+        width: 100%;
+    }
+    .s1-d1-1 h1 {
+        width: 330px;
+        font-size: 1em;
+    }
+    .s1-d1-1 h2 {
+        font-size: 2em;
+    }
+    .btn1 {
+        width: 200px;
+        font-size: 1em;
+    }
+    .btn2 {
+        width: 150px;
+        font-size: 1em;
+    }
+    .image1 {
+        border: 10px solid #fff;
+    }
+    .s1-d2 {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .s2-d2 {
+        grid-template-columns: 1fr 1fr;
+    }
+    .s3-d {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    .s4-div {
+        flex-wrap: wrap;
+    }
+    .s4-div a {
+        width: 330px;
+    }
+    .s4-div1 img {
+        width: 362px;
+    }
+    .s4-div a:hover {
+        transform: scale(1);
+    }
+    .s5-d {
+        flex-wrap: wrap;
+    }
+    .s5 h2 {
+        font-size: 1.7em;
+    }
+    .s5-d {
+        margin: 1rem;
+    }
+    .s5-d1,
+    .s5-d2,
+    .s5-d3 {
+        width: 300px;
+        height: 300px;
+    }
+    .s5-d1 p,
+    .s5-d2 p,
+    .s5-d3 p {
+        font-size: 1em;
+    }
+    .s5-p0 {
+        font-size: 1em;
+    }
+    .s5-p1,
+    .s5-p2 {
+        font-size: 1em;
+        line-height: -50px;
+    }
+    .div-footer {
+        flex-wrap: wrap;
+        text-align: center;
+    }
+    .div-footer1,
+    .div-footer2 {
+        width: 100%;
+    }
+    form input {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    header nav {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .liens {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .s1-d1 {
+        flex-direction: column;
+        margin: 20px;
+    }
+
+    .image1 {
+        margin-top: 20px;
+        width: 100%;
+    }
+
+    .s2-d2 {
+        grid-template-columns: 1fr;
+    }
+
+    .s3-d {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .s4-div {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .s4-div a {
+        width: 90%;
+        height: auto;
+    }
+    .s4-div1 img {
+        width: 100%;
+    }
+    .s5-d {
+        flex-direction: column;
+        align-items: center;
+    }
+    .s5-d-1 {
+        flex-wrap: wrap;
+    }
+    .s5-d-1 div a {
+        font-size: 1em;
+        padding: 1em;
+    }
+
+    footer {
+        padding-top: 5rem;
+    }
+
+    .div-footer {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .div-footer1 ul {
+        justify-content: center;
+        margin: 20px 0;
+    }
+}
